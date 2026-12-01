@@ -11,7 +11,7 @@ The system is made of FastAPI as the backend, sqlite as the database and Vue as 
 - 'frontend-src/' - frontend source code
 - 'bruno/' - API endpoint tests with Bruno
 
-The frontend is built with Vite and stored in `frontend-src/dist`. The backend serves that directory when it exists, so a normal deployment uses the same HTTPS origin for the page, API, and authentication cookies.
+The frontend is built with Vite and stored in `frontend-src/dist`. The backend serves that directory when it exists, so a normal deployment uses the same HTTPS origin for the page, API.
 
 ## Prerequisites
 
