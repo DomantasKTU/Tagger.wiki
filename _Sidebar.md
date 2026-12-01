@@ -1,6 +1,6 @@
 **Home**
 * [Home](https://github.com/DomantasKTU/Tagger/wiki)
-* Project goals 
+* [Project Goals](https://github.com/DomantasKTU/Tagger/wiki/Project-goals)
 
 **Docs**
 * Building and deploying
