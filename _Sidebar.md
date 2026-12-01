@@ -1,5 +1,12 @@
-[Home](https://github.com/DomantasKTU/Tagger/wiki)
+**Home**
+* [Home](https://github.com/DomantasKTU/Tagger/wiki)
+* Project goals 
 
-# Docs
-* 1
-* 2
+**Docs**
+* Building and deploying
+* System architecture
+* API
+* UI design
+
+**Overview**
+* Project results
