@@ -7,7 +7,7 @@
 * [System architecture](https://github.com/DomantasKTU/Tagger/wiki/System-architecture)
 * [API](https://github.com/DomantasKTU/Tagger/wiki/API)
   * [openapi.json](https://github.com/DomantasKTU/Tagger/wiki/openapi.json)
-* UI design
+* [UI design](https://github.com/DomantasKTU/Tagger/wiki/UI-design)
 
 **Overview**
 * Project results
