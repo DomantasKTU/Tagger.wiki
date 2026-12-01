@@ -10,4 +10,4 @@
 * [UI design](https://github.com/DomantasKTU/Tagger/wiki/UI-design)
 
 **Overview**
-* Project results
+* [Project results](https://github.com/DomantasKTU/Tagger/wiki/Project-results)
