@@ -1,3 +1,4 @@
+Openapi spec can be accessed by /openapi.json endpoint on a FastAPI server.
 ```
 {
   "openapi": "3.1.0",
