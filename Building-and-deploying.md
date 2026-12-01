@@ -35,7 +35,7 @@ git clone https://github.com/DomantasKTU/Tagger.git
 cd Tagger
 ```
 
-### 1. Configure environment variables
+### Configure environment variables
 
 Copy the example configuration:
 
@@ -60,13 +60,13 @@ Generate a suitable secret with:
 openssl rand -hex 32
 ```
 
-### 2. Create the Python environment
+### Create the Python environment
 
 ```sh
 uv sync
 ```
 
-### 3. Install and build the frontend
+### Install and build the frontend
 
 ```sh
 cd frontend-src
@@ -77,7 +77,7 @@ cd ..
 
 The build output is written to `frontend-src/dist`.
 
-### 4. Start the application
+### Start the application
 
 Start the FastAPI server after the frontend has been built:
 
@@ -106,7 +106,7 @@ Configure the following in **Configuration > General settings**:
 - Startup command: `bash startup.sh`
 - HTTPS Only: enabled
 
-### 2. Configure Github secrets
+### Configure Github secrets
 
 Add these repository secrets in **GitHub > Settings > Secrets and variables > Actions**:
 
