@@ -3,7 +3,7 @@
 * [Project inception and goals](https://github.com/DomantasKTU/Tagger/wiki/Project-inception-and-goals)
 
 **Docs**
-* Building and deploying
+* [Building and deploying](https://github.com/DomantasKTU/Tagger/wiki/Building-and-deploying)
 * System architecture
 * API
 * UI design
