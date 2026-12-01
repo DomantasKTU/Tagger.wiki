@@ -5,7 +5,7 @@
 **Docs**
 * [Building and deploying](https://github.com/DomantasKTU/Tagger/wiki/Building-and-deploying)
 * [System architecture](https://github.com/DomantasKTU/Tagger/wiki/System-architecture)
-* API
+* [API](https://github.com/DomantasKTU/Tagger/wiki/API)
   * [openapi.json](https://github.com/DomantasKTU/Tagger/wiki/openapi.json)
 * UI design
 
